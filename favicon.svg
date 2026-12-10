@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5243b"/><stop offset="1" stop-color="#f2683a"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#g)"/><text x="32" y="42" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#140c0d">DN</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0b0607"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#ff3b4f" stroke-opacity=".35" stroke-width="3"/>
+  <g stroke="#ff3b4f" stroke-width="3" stroke-linecap="round" stroke-opacity=".75">
+    <path d="M17 44 30 20M30 20 47 30M17 44 47 30M47 30 44 48"/>
+  </g>
+  <circle cx="17" cy="44" r="5.5" fill="#ff3b4f"/>
+  <circle cx="30" cy="20" r="5.5" fill="#ff3b4f"/>
+  <circle cx="44" cy="48" r="4" fill="#ff3b4f"/>
+  <circle cx="47" cy="30" r="6.5" fill="#ffb547"/>
+</svg>
